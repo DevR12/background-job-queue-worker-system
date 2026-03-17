@@ -239,7 +239,7 @@ SELECT * FROM jobs WHERE retry_count > 1;
 
 ---
 
-## 📌 Future Improvements
+## Future Improvements
 
 * Redis-based queue (BullMQ)
 * Distributed workers
